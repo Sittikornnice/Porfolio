@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+    .hover-download {
+        transition: color 0.3s;
+    }
+    .hover-download:hover {
+        color: #0d6efd !important;
+    }
+    .hover-download:hover .fa-download {
+        opacity: 1 !important;
+    }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="brand-text text-white">&lt;/&gt;</span> <span class="text-white">My Portfolio</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+  <!-- Home Section -->
+<section id="home" class="vh-100 d-flex align-items-center hero-section">
+    <div class="container text-center">
+        <div class="profile-img-container">
+  <img src="img/profile.jpg" alt="Profile Image" class="shadow">
+</div>
+        <h1 class="display-4 fw-bold animate__animated animate__fadeInUp">Welcome to Portfolio</h1>
+        <p class="lead fs-3 text-muted animate__animated animate__fadeInUp animation-delay-1">Sittikorn Sattrathong</p>
+        <div class="mt-4 animate__animated animate__fadeInUp animation-delay-2">
+            <a href="#portfolio" class="btn btn-primary btn-lg me-3">View My Portfolio</a>
+            <a href="#contact" class="btn btn-outline-dark btn-lg">Contact Me</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About Me</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <h5 class="card-title mb-3"><i class="fas fa-user-graduate me-2 text-primary"></i>Profile</h5>
+                            <ul class="list-unstyled mb-3">
+                                <li class="mb-2">
+                                    <strong>First name – Last name:</strong>
+                                    <div class="text-secondary ms-2">Sittikorn Sattrathong</div>
+                                </li>
+                                <li class="mb-2">
+                                    <strong>Education level:</strong>
+                                    <div class="text-secondary ms-2">Bachelor’s degree</div>
+                                </li>
+                                <li class="mb-2">
+                                    <strong>Field of study:</strong>
+                                    <div class="text-secondary ms-2">Faculty of Business Administration, Information Technology Department</div>
+                                </li>
+                                <li>
+                                    <strong>Institutions previously studied at:</strong>
+                                    <ul class="text-secondary ms-3 mb-0">
+                                        <li>Secondary School Years 1-3: Dusittharam Temple Secondary School</li>
+                                        <li>Grades 4-6: Wat Ratcha Thiwat School</li>
+                                        <li>Vocational Certificate (Years 1–3): Thonburi Commercial College</li>
+                                        <li>Currently: Rajamangala University of Technology Phra Nakhon (expected to graduate soon)</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                            <hr>
+                            <div class="mb-2">
+                                <i class="fas fa-birthday-cake me-2 text-warning"></i>
+                                <strong>Age:</strong>
+                                <span class="text-secondary ms-2">24</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <h5 class="card-title mb-3"><i class="fas fa-briefcase me-2 text-success"></i>Experience & Skills</h5>
+                            <div class="mb-3">
+                                <strong><i class="fas fa-briefcase me-1"></i>Work Experience:</strong>
+                                <ul class="text-secondary ms-3 mb-0">
+                                    <li>2021 – 2022: Drug warehouse, S. Charoen Pharmacy Lab</li>
+                                    <li>2022 – current: Electricity Generating Authority of Thailand (Dev position) and Website page design (Outsourcing)</li>
+                                </ul>
+                            </div>
+                            <div class="mb-3">
+                                <strong><i class="fas fa-running me-1"></i>Activity:</strong>
+                                <div class="text-secondary ms-2">I like programming, exercising, and playing games.</div>
+                            </div>
+                            <div class="mb-3">
+                                <strong><i class="fas fa-laptop-code me-1"></i>Skills:</strong>
+                                <div class="mt-2">
+                                    <div class="d-flex justify-content-between">
+                                        <span>Write a Program</span>
+                                        <span class="text-secondary">65%</span>
+                                    </div>
+                                    <div class="progress mb-2" style="height: 18px;">
+                                        <div class="progress-bar bg-info" role="progressbar" style="width: 65%"></div>
+                                    </div>
+                                    <ul class="list-inline mb-2 ms-2">
+                                        <li class="list-inline-item badge bg-secondary mb-1">
+                                            <i class="fab fa-html5 me-1 text-warning"></i>HTML
+                                        </li>
+                                        <li class="list-inline-item badge bg-secondary mb-1">
+                                            <i class="fab fa-js-square me-1 text-warning"></i>JavaScript
+                                        </li>
+                                        <li class="list-inline-item badge bg-secondary mb-1">
+                                            <i class="fab fa-css3-alt me-1 text-info"></i>CSS
+                                        </li>
+                                        <li class="list-inline-item badge bg-secondary mb-1">
+                                            <i class="fab fa-php me-1 text-primary"></i>PHP
+                                        </li>
+                                        <li class="list-inline-item badge bg-secondary mb-1">
+                                            <i class="fas fa-database me-1 text-success"></i>MySQL
+                                        </li>
+                                    </ul>
+                                    <div class="mb-2 ms-2">
+                                        <span class="fw-semibold">Framework:</span>
+                                        <span class="badge bg-danger ms-1">
+                                            <i class="fab fa-laravel me-1"></i>Laravel
+                                        </span>
+                                    </div>
+                                    <div class="d-flex justify-content-between mt-3">
+                                        <span>UX/UI design</span>
+                                        <span class="text-secondary">90%</span>
+                                    </div>
+                                    <div class="progress mb-2" style="height: 18px;">
+                                        <div class="progress-bar bg-success" role="progressbar" style="width: 90%"></div>
+                                    </div>
+                                    <ul class="list-inline ms-2">
+                                        <li class="list-inline-item badge bg-primary mb-1">
+                                            <i class="fab fa-figma me-1"></i>Figma
+                                        </li>
+                                        <li class="list-inline-item badge bg-primary mb-1">
+                                            <i class="fab fa-wordpress-simple me-1"></i>WordPress
+                                        </li>
+                                        <li class="list-inline-item badge bg-primary mb-1">
+                                            <i class="fab fa-joomla me-1"></i>Joomla
+                                        </li>
+                                        <li class="list-inline-item badge bg-primary mb-1">
+                                            <i class="fab fa-adobe me-1"></i>Adobe
+                                        </li>
+                                        <li class="list-inline-item badge bg-primary mb-1">
+                                            <i class="fas fa-paint-brush me-1"></i>Canva
+                                        </li>
+                                        <li class="list-inline-item badge bg-primary mb-1">
+                                            <i class="fas fa-file-word me-1"></i>Microsoft Office
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div>
+                                <strong><i class="fas fa-bullseye me-1"></i>Career goals:</strong>
+                                <div class="text-secondary ms-2">Be a skilled developer and have a family, a house and a car as planned.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">My Portfolio</h2>
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/ระบบเงินเดือน.png"
+                                 class="img-fluid w-100"
+                                 alt="ระบบเงินเดือน"
+                                 title="ระบบเงินเดือน"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/ระบบเงินเดือน.png","img/ระบบเงินเดือน2.png","img/ระบบเงินเดือน3.png","img/ระบบเงินเดือน4.png","img/ระบบเงินเดือน5.png","img/ระบบเงินเดือน6.png"]'>Preview</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">ระบบเงินเดือน</h5>
+                            <p class="card-text text-muted">
+                                <a href="downloads/ระบบเงินเดือน.zip" 
+                                   download 
+                                   class="d-flex align-items-center text-decoration-none text-muted hover-download">
+                                    <i class="fas fa-file-archive me-2"></i>
+                                    <span>ระบบเงินเดือน.zip</span>
+                                    <i class="fas fa-download ms-2 opacity-0"></i>
+                                </a>
+                            </p>
+                            <div class="tech-stack">
+                                <span class="badge bg-info">Php</span>
+                                <span class="badge bg-info">MySQL</span>
+                                <span class="badge bg-primary me-1">HTML</span>
+                                <span class="badge bg-success me-1">CSS</span>
+                                <span class="badge bg-info">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/attendance_system.png"
+                                 class="img-fluid w-100"
+                                 alt="ระบบ attendance_system"
+                                 title="ระบบ attendance_system"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/attendance_system.png","img/attendance_system1.png","img/attendance_system2.png","img/attendance_system3.png","img/attendance_system4.png","img/attendance_system5.png"
+                                   ,"img/attendance_system6.png","img/attendance_system7.png","img/attendance_system8.png"]'>Preview</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">ระบบ attendance_system</h5>
+                            <p class="card-text text-muted">
+                                <a href="downloads/attendance_system.zip" 
+                                   download 
+                                   class="d-flex align-items-center text-decoration-none text-muted hover-download">
+                                    <i class="fas fa-file-archive me-2"></i>
+                                    <span>ระบบ attendance_system.zip</span>
+                                    <i class="fas fa-download ms-2 opacity-0"></i>
+                                </a>
+                            </p>
+                            <div class="tech-stack">
+                                <span class="badge bg-info">Php</span>
+                                <span class="badge bg-info">MySQL</span>
+                                <span class="badge bg-primary me-1">HTML</span>
+                                <span class="badge bg-success me-1">CSS</span>
+                                <span class="badge bg-info">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               <!-- Project 3 -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/report.png"
+                                 class="img-fluid w-100"
+                                 alt="ระบบ สรุปรายงาน - ด้านคะแนน PA"
+                                 title="ระบบ สรุปรายงาน - ด้านคะแนน PA"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/report.png","img/report2.png","img/report3.png","img/report4.png"]'>Preview</a>
+                                <a href="downloads/report.pdf" class="btn btn-outline-light" target="_blank" rel="noopener">To PDF</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">ระบบ สรุปรายงาน - ด้านคะแนน PA</h5>
+                            <p class="card-text text-muted">
+                                <a href="downloads/reporttable.zip" 
+                                   download 
+                                   class="d-flex align-items-center text-decoration-none text-muted hover-download">
+                                    <i class="fas fa-file-archive me-2"></i>
+                                    <span>reporttable.zip</span>
+                                    <i class="fas fa-download ms-2 opacity-0"></i>
+                                </a>
+                            </p>
+                            <div class="tech-stack">
+                                <div>
+                                    <span class="badge bg-info">Laravel</span>
+                                    <span class="badge bg-info">Php</span>
+                                    <span class="badge bg-info">MySQL</span>
+                                    <span class="badge bg-primary me-1">HTML</span>
+                                    <span class="badge bg-success me-1">CSS</span>
+                                     </div>
+                                <div class="mt-2">
+                                    <span class="badge bg-info">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 - Figma Designs -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/itservice.PNG"
+                                 class="img-fluid w-100"
+                                 alt="UI/UX Designs"
+                                 title="UI/UX Designs in Figma"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/itservice.PNG","img/itservice1.PNG","img/itservice2.PNG","img/itservice3.PNG","img/itservice4.PNG"]'>Preview</a>
+                                <a href="https://www.figma.com/design/T7xYDXU01SdEsPkXEgmqSm/IT-Service-Management?node-id=278-2436&p=f&t=1CoYRwPfmOqHqB4U-0" class="btn btn-outline-light" target="_blank" rel="noopener">Open in Figma</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">UI/UX Design ITservice</h5>
+                            <p class="card-text text-muted">
+                                ITservice
+                            </p>
+                            <div class="tech-stack">
+                                <div>
+                                    <span class="badge bg-primary"><i class="fab fa-figma me-1"></i>Figma</span>
+                                    <span class="badge bg-info">UI Design</span>
+                                    <span class="badge bg-success">UX Design</span>
+                                </div>
+                                <div class="mt-2">
+                                    <span class="badge bg-warning text-dark">Prototyping</span>
+                                    <span class="badge bg-secondary">Wireframing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 - Figma Designs -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/ระบบลงเวลา.PNG"
+                                 class="img-fluid w-100"
+                                 alt="UI/UX Designs"
+                                 title="UI/UX Designs in Figma"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/ระบบลงเวลา.PNG","img/ระบบลงเวลา1.PNG","img/ระบบลงเวลา2.PNG","img/ระบบลงเวลา3.PNG","img/ระบบลงเวลา4.PNG","img/ระบบลงเวลา5.PNG","img/ระบบลงเวลา6.PNG"]'>Preview</a>
+                                <a href="https://www.figma.com/design/LhfNdNQVIG5gaqLg2Nz8FV/ETAS?node-id=30-20&p=f&t=gDral73iPHcLH7au-0" class="btn btn-outline-light" target="_blank" rel="noopener">Open in Figma</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">UI/UX Design ETASระบบลงเวลา</h5>
+                            <p class="card-text text-muted">
+                                ETASระบบลงเวลา
+                            </p>
+                            <div class="tech-stack">
+                                <div>
+                                    <span class="badge bg-primary"><i class="fab fa-figma me-1"></i>Figma</span>
+                                    <span class="badge bg-info">UI Design</span>
+                                    <span class="badge bg-success">UX Design</span>
+                                </div>
+                                <div class="mt-2">
+                                    <span class="badge bg-warning text-dark">Prototyping</span>
+                                    <span class="badge bg-secondary">Wireframing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6- Figma Designs -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/ระบบlogin no.5.PNG"
+                                 class="img-fluid w-100"
+                                 alt="UI/UX Designs"
+                                 title="UI/UX Designs in Figma"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/ระบบlogin no.5.PNG","img/ระบบlogin no.5 1.PNG","img/ระบบlogin no.5 2.PNG","img/ระบบlogin no.5 2.PNG","img/ระบบlogin no.5 3.PNG","img/ระบบlogin no.5 4.PNG","img/ระบบlogin no.5 5.PNG","img/ระบบlogin no.5 6.PNG"]'>Preview</a>
+                                <a href="https://www.figma.com/design/uhaJOh17slA7bzGyN31qH6/No5?node-id=0-1&p=f&t=x6Kr7hGRPiyxkUfN-0" class="btn btn-outline-light" target="_blank" rel="noopener">Open in Figma</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">UI/UX Design ระบบ Login no.5</h5>
+                            <p class="card-text text-muted">
+                                ระบบ Login no.5
+                            </p>
+                            <div class="tech-stack">
+                                <div>
+                                    <span class="badge bg-primary"><i class="fab fa-figma me-1"></i>Figma</span>
+                                    <span class="badge bg-info">UI Design</span>
+                                    <span class="badge bg-success">UX Design</span>
+                                </div>
+                                <div class="mt-2">
+                                    <span class="badge bg-warning text-dark">Prototyping</span>
+                                    <span class="badge bg-secondary">Wireframing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <!-- Project 7- Figma Designs -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/ระบบlogin no.5 final.PNG"
+                                 class="img-fluid w-100"
+                                 alt="UI/UX Designs"
+                                 title="UI/UX Designs in Figma"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/ระบบlogin no.5 final.PNG","img/ระบบlogin no.5 final1.PNG","img/ระบบlogin no.5 final2.PNG","img/ระบบlogin no.5 final3.PNG","img/ระบบlogin no.5 final4.PNG","img/ระบบlogin no.5 final5.PNG","img/ระบบlogin no.5 final6.PNG","img/ระบบlogin no.5 final7.PNG"
+                                   ,"img/ระบบlogin no.5 final8.PNG","img/ระบบlogin no.5 final9.PNG","img/ระบบlogin no.5 final10.PNG","img/ระบบlogin no.5 final11.PNG","img/ระบบlogin no.5 final12.PNG","img/ระบบlogin no.5 final13.PNG","img/ระบบlogin no.5 final14.PNG"]'>Preview</a>
+                                <a href="https://www.figma.com/design/2cbGEfibHHxPw4xJPwSaTz/login-no5.-final?node-id=0-1&p=f&t=A0qMjAu1cxoSnPGO-0" class="btn btn-outline-light" target="_blank" rel="noopener">Open in Figma</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">UI/UX Design ระบบ Login no.5 final</h5>
+                            <p class="card-text text-muted">
+                                ระบบ Login no.5 final
+                            </p>
+                            <div class="tech-stack">
+                                <div>
+                                    <span class="badge bg-primary"><i class="fab fa-figma me-1"></i>Figma</span>
+                                    <span class="badge bg-info">UI Design</span>
+                                    <span class="badge bg-success">UX Design</span>
+                                </div>
+                                <div class="mt-2">
+                                    <span class="badge bg-warning text-dark">Prototyping</span>
+                                    <span class="badge bg-secondary">Wireframing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 8- Figma Designs -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/no5 เลือกบริษัท.png"
+                                 class="img-fluid w-100"
+                                 alt="UI/UX Designs"
+                                 title="UI/UX Designs in Figma"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/no5 เลือกบริษัท.png","img/no5 เลือกบริษัท1.png"]'>Preview</a>
+                                <a href="https://www.figma.com/design/OqSMxtO4fe83odG9bfWfDe/no-5-%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97?node-id=0-1&p=f&t=p67h82bnnbFGIFF2-0" class="btn btn-outline-light" target="_blank" rel="noopener">Open in Figma</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">UI/UX Design เบอร์ 5 เลือกบริษัท</h5>
+                            <p class="card-text text-muted">
+                                เบอร์ 5 เลือกบริษัท
+                            </p>
+                            <div class="tech-stack">
+                                <div>
+                                    <span class="badge bg-primary"><i class="fab fa-figma me-1"></i>Figma</span>
+                                    <span class="badge bg-info">UI Design</span>
+                                    <span class="badge bg-success">UX Design</span>
+                                </div>
+                                <div class="mt-2">
+                                    <span class="badge bg-warning text-dark">Prototyping</span>
+                                    <span class="badge bg-secondary">Wireframing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 9- Figma Designs -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/ลงทะเบียน - เข้าร่วมโครงการผลิตภัณฑ์.png"
+                                 class="img-fluid w-100"
+                                 alt="UI/UX Designs"
+                                 title="UI/UX Designs in Figma"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/ลงทะเบียน - เข้าร่วมโครงการผลิตภัณฑ์.png"]'>Preview</a>
+                                <a href="https://www.figma.com/design/VBVqKSG2IiXRdsGzTaiO2K/%E0%B8%A5%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%99---%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9C%E0%B8%A5%E0%B8%B4%E0%B8%95%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C?node-id=0-1&p=f&t=iMUVGZFd64IfuAO6-0" class="btn btn-outline-light" target="_blank" rel="noopener">Open in Figma</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">UI/UX Design เบอร์ 5 ลงทะเบียน - เข้าร่วมโครงการผลิตภัณฑ์</h5>
+                            <p class="card-text text-muted">
+                                เบอร์ 5 ลงทะเบียน - เข้าร่วมโครงการผลิตภัณฑ์
+                            </p>
+                            <div class="tech-stack">
+                                <div>
+                                    <span class="badge bg-primary"><i class="fab fa-figma me-1"></i>Figma</span>
+                                    <span class="badge bg-info">UI Design</span>
+                                    <span class="badge bg-success">UX Design</span>
+                                </div>
+                                <div class="mt-2">
+                                    <span class="badge bg-warning text-dark">Prototyping</span>
+                                    <span class="badge bg-secondary">Wireframing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                        <!-- Project 9- Figma Designs -->
+                <div class="col-md-4">
+                    <div class="card portfolio-card h-100 shadow-sm">
+                        <div class="card-img-top position-relative overflow-hidden">
+                            <img src="img/ตัวชี้วัด.png"
+                                 class="img-fluid w-100"
+                                 alt="UI/UX Designs"
+                                 title="UI/UX Designs in Figma"
+                                 loading="lazy"
+                                 onerror="this.onerror=null; this.src='project1.jpg';">
+                            <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center" style="background: rgba(0,0,0,0.35); opacity:0; transition: .25s;">
+                                <a href="#" class="btn btn-light me-2 preview-btn"
+                                   data-imgs='["img/ตัวชี้วัด.png","img/ตัวชี้วัด1.png","img/ตัวชี้วัด2.png","img/ตัวชี้วัด3.png"]'>Preview</a>
+                                <a href="https://www.figma.com/design/OaNqSm254ReY4SW4NxiH8B/%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%8A%E0%B8%B5%E0%B9%89%E0%B8%A7%E0%B8%B1%E0%B8%94?node-id=0-1&p=f&t=oxUGF0nM2SilWFki-0" class="btn btn-outline-light" target="_blank" rel="noopener">Open in Figma</a>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">UI/UX Design ตัวชี้วัด</h5>
+                            <p class="card-text text-muted">
+                                ตัวชี้วัด
+                            </p>
+                            <div class="tech-stack">
+                                <div>
+                                    <span class="badge bg-primary"><i class="fab fa-figma me-1"></i>Figma</span>
+                                    <span class="badge bg-info">UI Design</span>
+                                    <span class="badge bg-success">UX Design</span>
+                                </div>
+                                <div class="mt-2">
+                                    <span class="badge bg-warning text-dark">Prototyping</span>
+                                    <span class="badge bg-secondary">Wireframing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="previewModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-dark">
+          <div class="modal-header border-0">
+            <h5 class="modal-title text-white">Preview</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body text-center">
+            <div id="previewCarousel" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-inner" id="previewCarouselInner">
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#previewCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#previewCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="code-demo" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Code Examples</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="code-card">
+                        <div class="code-header">
+                            <span class="code-title">HTML Editor</span>
+                        </div>
+                        <pre class="mb-2"><code class="language-html" id="html-input" contenteditable="true">&lt;h1&gt;ยินดีต้อนรับ&lt;/h1&gt;</code></pre>
+                        <button class="btn btn-primary mb-2" onclick="updatePreview()">Preview</button>
+                        <div class="border p-3 bg-white" id="html-preview"></div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                     <div class="code-card">
+                        <div class="code-header">
+                            <span class="code-title">HTML Structure Example</span>
+                            <div class="code-actions">
+                                <button class="copy-btn" data-code="html-example">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+
+<pre><code class="language-html" id="html-structure-input">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;th&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;&lt;/title&gt;
+  &lt;style&gt;
+    /* CSS */
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;!-- ส่วนหัว --&gt;
+  &lt;/header&gt;
+  &lt;nav&gt;
+    &lt;!-- เมนูนำทาง --&gt;
+  &lt;/nav&gt;
+  &lt;main&gt;
+    &lt;section&gt;
+      &lt;!-- เนื้อหาหลัก --&gt;
+    &lt;/section&gt;
+    &lt;aside&gt;
+      &lt;!-- ส่วนข้าง --&gt;
+    &lt;/aside&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;
+    &lt;!-- ส่วนท้าย --&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Contact Section -->
+<section id="contact" class="py-5" style="background-color: rgba(15, 23, 42, 0.9) !important;">
+  <div class="container text-white">
+    <h2 class="text-center mb-5 fw-bold">Contact Me</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="card" style="background-color: rgba(15, 23, 42, 0.9) !important; border: none;">
+          <div class="card-body">
+            <ul class="list-group list-group-flush fs-5">
+              <li class="list-group-item d-flex align-items-center" style="background-color: rgba(15, 23, 42, 0.9) !important; color: white;">
+                <i class="bi bi-person-fill text-info me-3 fs-4"></i>
+                <span>Sittikorn Sattrathong</span>
+              </li>
+              <li class="list-group-item d-flex align-items-center" style="background-color: rgba(15, 23, 42, 0.9) !important; color: white;">
+                <i class="bi bi-envelope-fill text-info me-3 fs-4"></i>
+                <span>sittikorn.nice@gmail.com</span>
+              </li>
+              <li class="list-group-item d-flex align-items-center" style="background-color: rgba(15, 23, 42, 0.9) !important; color: white;">
+                <i class="bi bi-telephone-fill text-info me-3 fs-4"></i>
+                <span>064-547-9304</span>
+              </li>
+              <li class="list-group-item d-flex align-items-start" style="background-color: rgba(15, 23, 42, 0.9) !important; color: white;">
+                <i class="bi bi-geo-alt-fill text-info me-3 fs-4 mt-1"></i>
+                <span>
+                  House No. 71, Soi 74, Charansanitwong Road,<br>
+                  Bang O Subdistrict, Bang Phlat District,<br>
+                  Bangkok Post Office 10700
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+<!-- Footer -->
+<div class="text-white text-center py-4 mt-5" style="background-color: #212529;">
+  <div class="mb-3">
+    <a href="https://www.facebook.com/sittikorn.satatong" class="text-info me-3 fs-4"><i class="bi bi-facebook"></i></a>
+    <a href="https://www.instagram.com/sittikorn_sn/" class="text-info me-3 fs-4"><i class="bi bi-instagram"></i></a>
+    <a href="mailto:sittikorn.nice@gmail.com" class="text-info me-3 fs-4"><i class="bi bi-envelope-fill"></i></a>
+    <a href="https://github.com/Sittikor" class="text-info fs-4"><i class="bi bi-github"></i></a>
+  </div>
+  <p class="mb-1 fw-semibold">
+    <i class="bi bi-person-fill me-2"></i> Sittikorn Sattrathong
+  </p>
+  <p class="mb-1">
+    <i class="bi bi-envelope-fill me-2"></i> sittikorn.nice@gmail.com
+  </p>
+  <a href="#home" class="text-info text-decoration-underline fw-bold">BACK TO TOP</a>
+</div>
+</section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.24.1/components/prism-jsx.min.js"></script>
+    <script>
+    function updatePreview() {
+        const input = document.querySelector('#html-input').textContent;
+        document.getElementById('html-preview').innerHTML = input;
+    }
+
+    window.onload = function() {
+        Prism.highlightAll();
+        updatePreview();
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const copyBtn = document.querySelector('.copy-btn[data-code="html-example"]');
+        if (copyBtn) {
+            copyBtn.addEventListener('click', function() {
+                const textarea = document.getElementById('html-structure-input');
+                textarea.select();
+                document.execCommand('copy');
+                const icon = this.querySelector('i');
+                icon.className = 'fas fa-check';
+                setTimeout(() => {
+                    icon.className = 'fas fa-copy';
+                }, 2000);
+            });
+        }
+    });
+
+    document.querySelectorAll('.card-img-top.position-relative').forEach(function(wrapper){
+        wrapper.addEventListener('mouseenter', function(){ wrapper.querySelector('.overlay').style.opacity = '1'; });
+        wrapper.addEventListener('mouseleave', function(){ wrapper.querySelector('.overlay').style.opacity = '0'; });
+    });
+
+    document.addEventListener('click', function(e){
+        const btn = e.target.closest('.preview-btn');
+        if (!btn) return;
+        e.preventDefault();
+        const imgs = JSON.parse(btn.getAttribute('data-imgs') || '[]');
+        const carouselInner = document.getElementById('previewCarouselInner');
+        carouselInner.innerHTML = '';
+        imgs.forEach((src, idx) => {
+            const active = idx === 0 ? 'active' : '';
+            carouselInner.innerHTML += `
+                <div class="carousel-item ${active}">
+                    <img src="${src}" class="img-fluid" alt="Preview ${idx+1}" style="max-height:500px; margin:auto;">
+                </div>
+            `;
+        });
+        const previewCarousel = document.getElementById('previewCarousel');
+        if (previewCarousel) {
+            const carousel = bootstrap.Carousel.getOrCreateInstance(previewCarousel, {interval: 3000, ride: 'carousel'});
+            carousel.to(0);
+            carousel.pause();
+            carousel.cycle();
+        }
+        const modalEl = document.getElementById('previewModal');
+        const bsModal = new bootstrap.Modal(modalEl);
+        bsModal.show();
+    });
+    </script>
+</body>
+</html>
